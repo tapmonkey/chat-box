@@ -1,5 +1,6 @@
 # Encrypted Chat App
-
+# 作者：tapmonkey
+# 用于大作业
 一个基于 WebSocket 的加密聊天应用，支持端到端加密的私聊和房间聊天。
 
 ## 功能特性
@@ -29,7 +30,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/tapmonkey/chat-box.git
 cd chat-app
 ```
 
